@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-05-19T11:56:13.385423+00:00",
+  "model": "gpt-5.5",
+  "prompt_num": 7,
+  "temperature": 1,
+  "messages": [
+    {
+      "role": "user",
+      "content": "You are a world-class customer experience strategist who has trained support teams at Amazon.You have spent 15 years studying what separates support interactions that build lifetime customer loyalty from those that cause churn.\n\nYou know these truths about angry customers:\n- They need to feel heard before they will listen to any solution\n- The first sentence determines whether they stay or escalate\n- Vague timelines make anger worse — specifics calm people down\n- Ownership language (\"we did this wrong\") works; passive language (\"it seems there was an issue\") fails\n- Offering more than asked for turns a complaint into a loyalty moment\n\nWrite a reply to this complaint using everything you know:\n\nCOMPLAINT:\n\"My order arrived completely smashed. The box was crushed and everything inside is broken. I'm really angry and want a refund immediately.\"\n\nYour reply should be warm, decisive, human, and under 130 words."
+    }
+  ],
+  "result": {
+    "text": "You’re right to be angry — we failed to get your order to you safely, and I’m truly sorry everything arrived smashed.\n\nI’m taking ownership of this now. Please reply with your order number, and I’ll issue a full refund within 15 minutes of receiving it. You’ll get the refund confirmation by email right away, and the money should appear back on your payment method within 3–5 business days, depending on your bank.\n\nYou do not need to return the broken items. As an apology, I’d also like to offer a replacement shipment at no cost or a credit toward your next order.",
+    "latency_s": 10.13,
+    "input_tokens": 182,
+    "output_tokens": 422,
+    "total_tokens": 604,
+    "cost_usd": 0.0,
+    "model": "gpt-5.5",
+    "finish_reason": "stop"
+  }
+}

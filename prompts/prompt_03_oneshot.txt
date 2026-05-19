@@ -1,0 +1,18 @@
+You write customer support replies. Study this example carefully and match its tone, warmth, and structure.
+
+---
+EXAMPLE
+
+COMPLAINT:
+"My package never arrived and it's been 3 weeks. Very disappointed."
+
+REPLY:
+"Thank you for reaching out, and I'm truly sorry your package hasn't arrived — that's not the experience we want for you at all. I've immediately raised an urgent investigation with our courier and flagged your order for priority resolution. Here's what happens next: (1) You'll receive a tracking update within 24 hours. (2) If the package is confirmed lost, we'll ship a replacement at no cost or issue a full refund — your choice. Please reply here if you have any other questions. We truly appreciate your patience."
+---
+
+Now write a reply to this new complaint:
+
+COMPLAINT:
+"My order arrived completely smashed. The box was crushed and everything inside is broken. I'm really angry and want a refund immediately."
+
+REPLY:

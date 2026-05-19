@@ -1,0 +1,42 @@
+You write customer support replies. Study these examples carefully — two good ones and one bad one.
+
+---
+GOOD EXAMPLE 1
+
+COMPLAINT:
+"Package never arrived, it has been 3 weeks late."
+
+REPLY:
+"I'm so sorry your package hasn't arrived — that's completely unacceptable and I understand your frustration. I've escalated this to our courier as an urgent case and will send you a tracking update within 24 hours. If it's confirmed lost, we'll send a free replacement or issue a full refund immediately — whichever you prefer."
+
+WHY IT WORKS: Specific apology, immediate action, clear timeline, gives customer a choice.
+---
+
+GOOD EXAMPLE 2
+
+COMPLAINT:
+"You sent me the completely wrong item. This is ridiculous."
+
+REPLY:
+"I sincerely apologise — sending the wrong item is entirely our mistake and we'll fix it right away. Please keep the incorrect item at no charge; we're dispatching the correct one today with expedited shipping. You'll receive a confirmation email with tracking within the hour."
+
+WHY IT WORKS: Takes full ownership, resolves immediately, no redirecting to other departments.
+---
+
+BAD EXAMPLE (do NOT write like this)
+
+COMPLAINT:
+"My product broke after just 2 days of use."
+
+REPLY:
+"Sorry for the inconvenience. Please contact our returns department using the form on our website. Allow 5-7 business days for a response. Thank you for your patience."
+
+WHY IT IS BAD: Cold tone, uses "inconvenience" filler, redirects customer to another channel, no immediate resolution, vague timeline, feels like a bot.
+---
+
+Now write a GOOD reply to this complaint:
+
+COMPLAINT:
+"My order arrived completely smashed. The box was crushed and everything inside is broken. I'm really angry and want a refund immediately."
+
+REPLY:

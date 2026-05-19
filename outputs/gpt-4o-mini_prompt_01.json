@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-05-19T11:32:54.207060+00:00",
+  "model": "gpt-4o-mini",
+  "prompt_num": 1,
+  "temperature": 0,
+  "messages": [
+    {
+      "role": "user",
+      "content": "A customer sent this message:\n\n\"My order arrived completely smashed. The box was crushed and everything inside is broken. I'm really angry and want a refund immediately.\"\n\nWrite a customer support reply."
+    }
+  ],
+  "result": {
+    "text": "Subject: We're Here to Help with Your Order\n\nDear [Customer's Name],\n\nI’m truly sorry to hear that your order arrived in such poor condition. I understand how frustrating this must be, and I appreciate you bringing it to our attention.\n\nTo resolve this issue as quickly as possible, I’d like to offer you a full refund. Please provide me with your order number and any photos of the damaged items and packaging, if you have them. This will help us improve our shipping process and prevent similar issues in the future.\n\nOnce I have that information, I’ll process your refund right away. Thank you for your patience, and again, I apologize for the inconvenience.\n\nBest regards,\n\n[Your Name]  \n[Your Position]  \n[Company Name]  \n[Contact Information]  ",
+    "latency_s": 3.595,
+    "input_tokens": 44,
+    "output_tokens": 158,
+    "total_tokens": 202,
+    "cost_usd": 0.0,
+    "model": "gpt-4o-mini",
+    "finish_reason": "stop"
+  }
+}

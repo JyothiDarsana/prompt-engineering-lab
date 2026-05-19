@@ -1,0 +1,5 @@
+A customer sent this message:
+
+"My order arrived completely smashed. The box was crushed and everything inside is broken. I'm really angry and want a refund immediately."
+
+Write a customer support reply.

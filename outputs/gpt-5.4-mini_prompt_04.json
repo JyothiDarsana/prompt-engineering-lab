@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-05-19T11:55:20.950099+00:00",
+  "model": "gpt-5.4-mini",
+  "prompt_num": 4,
+  "temperature": 1,
+  "messages": [
+    {
+      "role": "user",
+      "content": "You write customer support replies. Study these examples carefully — two good ones and one bad one.\n\n---\nGOOD EXAMPLE 1\n\nCOMPLAINT:\n\"Package never arrived, it has been 3 weeks late.\"\n\nREPLY:\n\"I'm so sorry your package hasn't arrived — that's completely unacceptable and I understand your frustration. I've escalated this to our courier as an urgent case and will send you a tracking update within 24 hours. If it's confirmed lost, we'll send a free replacement or issue a full refund immediately — whichever you prefer.\"\n\nWHY IT WORKS: Specific apology, immediate action, clear timeline, gives customer a choice.\n---\n\nGOOD EXAMPLE 2\n\nCOMPLAINT:\n\"You sent me the completely wrong item. This is ridiculous.\"\n\nREPLY:\n\"I sincerely apologise — sending the wrong item is entirely our mistake and we'll fix it right away. Please keep the incorrect item at no charge; we're dispatching the correct one today with expedited shipping. You'll receive a confirmation email with tracking within the hour.\"\n\nWHY IT WORKS: Takes full ownership, resolves immediately, no redirecting to other departments.\n---\n\nBAD EXAMPLE (do NOT write like this)\n\nCOMPLAINT:\n\"My product broke after just 2 days of use.\"\n\nREPLY:\n\"Sorry for the inconvenience. Please contact our returns department using the form on our website. Allow 5-7 business days for a response. Thank you for your patience.\"\n\nWHY IT IS BAD: Cold tone, uses \"inconvenience\" filler, redirects customer to another channel, no immediate resolution, vague timeline, feels like a bot.\n---\n\nNow write a GOOD reply to this complaint:\n\nCOMPLAINT:\n\"My order arrived completely smashed. The box was crushed and everything inside is broken. I'm really angry and want a refund immediately.\"\n\nREPLY:"
+    }
+  ],
+  "result": {
+    "text": "\"I'm truly sorry — receiving a smashed order is completely unacceptable, and I understand why you're angry. We'll fix this immediately. I've started a full refund for you right now, and you’ll receive a confirmation email shortly. Please don’t worry about returning the damaged items unless we ask for them — if needed, we’ll arrange that at no cost to you.\"",
+    "latency_s": 1.27,
+    "input_tokens": 368,
+    "output_tokens": 74,
+    "total_tokens": 442,
+    "cost_usd": 0.0,
+    "model": "gpt-5.4-mini",
+    "finish_reason": "stop"
+  }
+}
